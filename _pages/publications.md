@@ -67,6 +67,7 @@ nav_order: 2
 <script>
   (() => {
     const publicationRankings = {
+      zhong2026DigitalTwinBrain: "CCF-B",
       wang2020RegLine: "CCF-C · 人机交互国际重要会议",
       11477004: "CCF-B · 情感计算国际顶级期刊",
       SMEDDINCK201920: "游戏与娱乐计算国际重要期刊",
