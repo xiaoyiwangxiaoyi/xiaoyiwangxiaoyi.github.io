@@ -87,6 +87,11 @@ nav_order: 2
         const ranking = entry ? publicationRankings[entry.id] : null;
         const periodical = entry?.querySelector(".periodical");
 
+        if (entry?.id === "zhong2026DigitalTwinBrain") {
+          const venue = periodical?.querySelector("em");
+          if (venue) venue.textContent = venue.textContent.replace(/^\s*In\s+/, "");
+        }
+
         if (ranking && periodical && !periodical.querySelector(".venue-ranking")) {
           const rankingLabel = document.createElement("span");
 
