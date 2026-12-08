@@ -89,7 +89,11 @@ nav_order: 2
 
         if (entry?.id === "zhong2026DigitalTwinBrain") {
           const venue = periodical?.querySelector("em");
-          if (venue) venue.textContent = venue.textContent.replace(/^\s*In\s+/, "");
+          if (venue) {
+            venue.textContent = venue.textContent.replace(/^\s*In\s+/, "");
+            const year = venue.nextSibling;
+            if (year?.nodeType === Node.TEXT_NODE) year.textContent = year.textContent.replace(/^\s*,\s*/, " ");
+          }
         }
 
         if (ranking && periodical && !periodical.querySelector(".venue-ranking")) {
